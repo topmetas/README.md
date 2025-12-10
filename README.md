@@ -124,8 +124,8 @@ Tech: **Node.js, Binance API, TypeScript**
 
 # 🌍 Connect With Me
 
-📧 **Email:** seuemail@exemplo.com  
-💼 **LinkedIn:** https://linkedin.com/in/SEU-USUARIO  
+📧 **Email:** osvaldoabjunior2014@gmail.com  
+💼 **LinkedIn:** https://linkedin.com/in/ 
 🌐 **Portfolio:** coming soon  
 
 ---
